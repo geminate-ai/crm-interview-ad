@@ -1,0 +1,44 @@
+[
+  {
+    "id": "prod-lp210",
+    "model": "LP Laser 210",
+    "family": "Laser",
+    "features": ["monochrome", "USB", "150-sheet tray"],
+    "supportedMedia": ["A4", "A5", "Letter"]
+  },
+  {
+    "id": "prod-lp210w",
+    "model": "LP Laser 210W",
+    "family": "Laser",
+    "features": ["monochrome", "USB", "Wi-Fi", "150-sheet tray"],
+    "supportedMedia": ["A4", "A5", "Letter"]
+  },
+  {
+    "id": "prod-lp310dn",
+    "model": "LP Laser 310DN",
+    "family": "Laser",
+    "features": ["monochrome", "Ethernet", "automatic duplex", "250-sheet tray"],
+    "supportedMedia": ["A4", "A5", "Letter", "Legal"]
+  },
+  {
+    "id": "prod-ip420",
+    "model": "LP InkPro 420",
+    "family": "Inkjet",
+    "features": ["colour", "USB", "borderless photo"],
+    "supportedMedia": ["A4", "A5", "Letter", "Photo 4x6"]
+  },
+  {
+    "id": "prod-ip420p",
+    "model": "LP InkPro 420 Plus",
+    "family": "Inkjet multifunction",
+    "features": ["colour", "Wi-Fi", "scan", "copy", "automatic document feeder"],
+    "supportedMedia": ["A4", "A5", "Letter", "Photo 4x6"]
+  },
+  {
+    "id": "prod-dm900",
+    "model": "LP DotMatrix 900",
+    "family": "Impact",
+    "features": ["continuous stationery", "multipart forms", "USB", "parallel port"],
+    "supportedMedia": ["continuous paper", "single sheet", "multipart forms"]
+  }
+]

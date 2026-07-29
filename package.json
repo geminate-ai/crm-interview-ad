@@ -1,0 +1,45 @@
+{
+  "name": "lankaprint-customer-complaint-agent",
+  "version": "2.0.0",
+  "description": "Private assessment starter for the LankaPrint Solutions complaint-agent exercise.",
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "dev:python-agent": "python -m uvicorn services.agent_python.app.main:app --host 127.0.0.1 --port 8001 --reload",
+    "dev:all": "concurrently -k -n web,agent \"npm run dev\" \"npm run dev:python-agent\"",
+    "build": "vite build && tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "DATABASE_PATH=./data/test.db vitest run",
+    "db:reset": "node --import tsx scripts/db-reset.ts",
+    "smoke": "node --import tsx scripts/smoke.ts",
+    "scan:secrets": "node --import tsx scripts/scan-secrets.ts",
+    "preview": "vite preview",
+    "start": "node .output/server/index.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "1.170.18",
+    "@tanstack/react-start": "1.168.32",
+    "drizzle-orm": "1.0.0-rc.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.15",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.1",
+    "concurrently": "9.2.1",
+    "drizzle-kit": "1.0.0-rc.4",
+    "nitro": "3.0.1-alpha.2",
+    "tsx": "4.21.0",
+    "typescript": "6.0.2",
+    "vite": "8.0.14",
+    "vitest": "4.1.1"
+  }
+}

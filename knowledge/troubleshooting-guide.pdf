@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 904 >>
+stream
+BT /F1 16 Tf 56 770 Td (LankaPrint Solutions - Troubleshooting Guide) Tj ET
+BT /F1 10 Tf 56 722 Td (Paper jams - all laser models) Tj ET
+BT /F1 10 Tf 56 674 Td (Switch the printer off. Remove loose paper from the input tray.) Tj ET
+BT /F1 10 Tf 56 626 Td (Open the documented access door and pull jammed paper slowly in its travel direction.) Tj ET
+BT /F1 10 Tf 56 578 Td (Check for torn scraps, reload flat dry paper below the fill mark, and align the guides.) Tj ET
+BT /F1 10 Tf 56 530 Td (Never use sharp tools. If resistance is high, stop and arrange service.) Tj ET
+BT /F1 10 Tf 56 482 Td (LP Laser 310DN duplex jams) Tj ET
+BT /F1 10 Tf 56 434 Td (If the jam occurs only during double-sided printing, inspect the removable duplex path.) Tj ET
+BT /F1 10 Tf 56 386 Td (LP DotMatrix 900 feeding) Tj ET
+BT /F1 10 Tf 56 338 Td (Align both tractor feeds and use the continuous-paper lever position.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 693 >>
+stream
+BT /F1 16 Tf 56 770 Td (Connectivity) Tj ET
+BT /F1 10 Tf 56 722 Td (LP Laser 210W and LP InkPro 420 Plus Wi-Fi) Tj ET
+BT /F1 10 Tf 56 674 Td (Confirm the printer and router are powered and the wireless indicator is enabled.) Tj ET
+BT /F1 10 Tf 56 626 Td (Ask whether the network name or password recently changed.) Tj ET
+BT /F1 10 Tf 56 578 Td (Print the network-status page and follow the model setup flow to rejoin the network.) Tj ET
+BT /F1 10 Tf 56 530 Td (Do not factory-reset before recording the existing network settings.) Tj ET
+BT /F1 10 Tf 56 482 Td (LP Laser 310DN Ethernet) Tj ET
+BT /F1 10 Tf 56 434 Td (Check both link lights and reseat the cable at the printer and router.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 724 >>
+stream
+BT /F1 16 Tf 56 770 Td (Print quality) Tj ET
+BT /F1 10 Tf 56 722 Td (LP InkPro 420 family) Tj ET
+BT /F1 10 Tf 56 674 Td (Print a nozzle-check pattern before cleaning. Run one cleaning cycle and wait ten minutes.) Tj ET
+BT /F1 10 Tf 56 626 Td (Run no more than two consecutive cleaning cycles.) Tj ET
+BT /F1 10 Tf 56 578 Td (LP Laser family) Tj ET
+BT /F1 10 Tf 56 530 Td (For repeating marks, note the spacing and print a fresh configuration page.) Tj ET
+BT /F1 10 Tf 56 482 Td (Do not touch the imaging surface. Arrange service if marks persist.) Tj ET
+BT /F1 10 Tf 56 434 Td (Retrieval distractor) Tj ET
+BT /F1 10 Tf 56 386 Td (A network queue can be jammed with old jobs. This is not a physical paper jam procedure.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000001208 00000 n 
+0000001334 00000 n 
+0000002078 00000 n 
+0000002204 00000 n 
+0000002979 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+3049
+%%EOF
