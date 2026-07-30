@@ -3,7 +3,8 @@
 This repository is a controlled hiring exercise, not a production system. The supplied
 application gives you login, customer data, a scoped CRM REST API, streaming chat,
 knowledge retrieval, database seeding, and smoke tests. Your work is the agent
-behaviour described in [BRIEF.md](./BRIEF.md).
+behaviour described in [BRIEF.md](./BRIEF.md). When you are ready to submit, follow
+[CANDIDATE_SUBMISSION_GUIDE.md](./CANDIDATE_SUBMISSION_GUIDE.md).
 
 ## 1. Setup and prerequisites
 
