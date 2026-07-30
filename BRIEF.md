@@ -111,6 +111,10 @@ you used the optional Python/separate service.
 The implementation must be in the pull request. Reviewers allow up to ten minutes for
 setup fixes before deciding it cannot run.
 
+Follow [CANDIDATE_SUBMISSION_GUIDE.md](./CANDIDATE_SUBMISSION_GUIDE.md) for the complete
+step-by-step GitHub workflow. Do not fork the public starter repository or open a pull
+request against it; your submission repository and pull request must remain private.
+
 ## Public scenarios
 
 - One owned printer with a paper jam: retrieve the purchase and correct guide.
